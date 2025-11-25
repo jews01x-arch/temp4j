@@ -90,6 +90,7 @@ function readProxyMappings(filename = CONFIG.PROXY_FILE) {
 
 function getProxyForWallet(walletIndex, proxyMappings) {
     const key = `pk${walletIndex}`;
+
     const proxy = proxyMappings[key];
     
     if (!proxy) {
@@ -98,6 +99,7 @@ function getProxyForWallet(walletIndex, proxyMappings) {
     }
     
     console.log(`  🔗 Proxy: ${proxy}`);
+
     return proxy;
 }
 
